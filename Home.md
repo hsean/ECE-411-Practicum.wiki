@@ -17,6 +17,6 @@
 * SparkFun Electronics (<http://www.sparkfun.com>)
 
 ### PROJECT GOALS
-- **MUSTS**
-- **SHOULDS**
-- **MAYS**
+1. **MUSTS**
+2. **SHOULDS**
+3. **MAYS**
