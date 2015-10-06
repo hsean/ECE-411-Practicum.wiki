@@ -3,6 +3,5 @@
 ### PROJECT MEMBERS
 * Alhaddad, Waleed
 * Hendrickson, Sean
-* Rue, Jared
 * Steele, Adrian
 
