@@ -4,6 +4,7 @@
 * Alhaddad, Waleed
 * Hendrickson, Sean
 * Steele, Adrian
+* Taylor, Griffin
 
 ### DEVELOPMENT TOOLS
 * Revision control: Github/GIT
