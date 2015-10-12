@@ -1,10 +1,10 @@
 # ECE 411 Practicum wiki!
 
 ### PROJECT MEMBERS
-* Alhaddad, Waleed
-* Hendrickson, Sean
-* Steele, Adrian
-* Taylor, Griffin
+* Alhaddad, Waleed <alhad@pdx.edu>
+* Hendrickson, Sean <hsean@pdx.edu>
+* Steele, Adrian <steelead@pdx.edu>
+* Taylor, Griffin <griffin.taylorb@gmail.com>
 
 ### DEVELOPMENT TOOLS
 * Revision control: Github/GIT
