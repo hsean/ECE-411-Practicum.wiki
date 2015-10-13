@@ -16,6 +16,9 @@ For now, these components are just a quick overview of the types of parts we wil
 ## Gyroscopes and/or accelerometers
 * Motion Processing Unit, $12.95 (<https://www.sparkfun.com/products/11234>)
 
+## Stepper Motor
+* Small Stepper Motor, $6.95 (<https://www.sparkfun.com/products/10551>)
+
 ## Power
 * 9v battery holder, $1.31 (<http://www.alliedelec.com/keystone-electronics-1295/70182304/>)
 
