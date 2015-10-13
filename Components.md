@@ -1,10 +1,18 @@
 For now, these components are just a quick overview of the types of parts we will need.  
 (e.g. microprocessor, accelerometer, gyroscope)
 
+## AVR Programmer
+* Pocket AVR Programmer, $14.95 (<https://www.sparkfun.com/products/9825>)
+* AVR Programming Cable, $1.95 (<https://www.sparkfun.com/products/9215>)
+
 ## Microcontrollers
-* ATMEGA328-PU-ND (<http://www.digikey.com/product-detail/en/ATMEGA328-PU/ATMEGA328-PU-ND/2271026>) $3.38
+* ATMEGA328-PU-ND, $3.38 (<http://www.digikey.com/product-detail/en/ATMEGA328-PU/ATMEGA328-PU-ND/2271026>) 
 
 ## Accelerometers
-* 
+* Tiple Axis Accelerometer, $9.95 (<https://www.sparkfun.com/products/12756>)
+* 3-Axis MEMS Accelerometer, $2.95 (<https://www.sparkfun.com/products/10953>)
+
+## Gyroscopes and/or accelerometers
+* Motion Processing Unit, $12.95 (<https://www.sparkfun.com/products/11234>)
 
 
