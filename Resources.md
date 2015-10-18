@@ -15,4 +15,6 @@
 
  * An important piece of information to take away from the accelerometer vs. gyroscope article is this, "The typical two-axis accelerometer gives users a direction of gravity in an aircraft, smartphone, car or other device. In comparison, a gyroscope is intended to determine an angular position based on the principle of rigidity of space."
 
-* Additional info on actuators (<http://www.robotshop.com/blog/en/how-to-make-a-robot-lesson-3-actuators-2-3703>)
+* Additional info on actuators (<http://www.robotshop.com/blog/en/how-to-make-a-robot-lesson-3-actuators-2-3703>)  
+
+* Statistics of Natural Hand Movements (<http://www.ncbi.nlm.nih.gov/pmc/articles/PMC2636901/>)
