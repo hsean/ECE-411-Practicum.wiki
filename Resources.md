@@ -1,4 +1,5 @@
 ## How To's
+* Beginner's guide to accelerometers (<http://www.dimensionengineering.com/info/accelerometers>)
 * How an accelerometer works (<https://www.youtube.com/watch?v=i2U49usFo10>)   
 * How to use an accelerometer (<http://physics.rutgers.edu/~aatish/teach/srr/workshop3.pdf>)  
 * Atmel AVR Programming (<https://www.youtube.com/watch?v=XyHctU31vas>)
