@@ -10,6 +10,11 @@
 * Another Example with LCD (<https://www.youtube.com/watch?v=3n0BZv3cCQg>)  
 * Article "Using Gravity to Estimate Accelerometer Orientation" (<http://www.computer.org/csdl/proceedings/iswc/2003/2034/00/20340252.pdf>)  
 
+## Similar/Same Ideas as our Project
+* Center Arm with 2 servos (<https://www.youtube.com/watch?v=T0SFAdPUUYs>)
+* Self Balancing Table (<https://www.youtube.com/watch?v=5uR34U1qc-Q>)
+* Balancing Ball on Plate (<https://www.youtube.com/watch?v=K-F_T59ZDPw>)
+
 ## Additional Info
 * Difference between an accelerometer vs. gyroscope (<http://www.livescience.com/40103-accelerometer-vs-gyroscope.html>)
 
