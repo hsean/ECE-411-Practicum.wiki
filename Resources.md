@@ -14,6 +14,7 @@
 * What is a Microcontroller (<https://www.youtube.com/watch?v=jKT4H0bstH8>)
 * Introduction to programming a Microcontroller (<https://www.youtube.com/watch?v=FwBdO-dCd0E>)
 * Programming an atmel microcontroller example (<https://www.youtube.com/watch?v=XyHctU31vas>)
+* Controling servos with microcontroller (<https://www.youtube.com/watch?v=dmjvHvw3Rc8>)
 
 ## Similar/Same Ideas as our Project
 * Center Arm with 2 servos (<https://www.youtube.com/watch?v=T0SFAdPUUYs>)
