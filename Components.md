@@ -8,6 +8,13 @@ For now, these components are just a quick overview of the types of parts we wil
 ## Microcontrollers
 * ATMEGA328-PU-ND, $3.38 (<http://www.digikey.com/product-detail/en/ATMEGA328-PU/ATMEGA328-PU-ND/2271026>) 
 
+## Servos
+
+
+## Servo Controllers
+* Micro Serial Servo Controller, 8 channel, no USB $20(<https://www.servocity.com/html/micro_serial_servo_controller_.html#.ViUYu_mrTIU>)
+* Micro Maestro 6-channel USB, $USB (<https://www.servocity.com/html/micro_maestro_6-channel_usb__6.html#.ViUYtfmrTIU>)
+
 ## Accelerometers
 * Tiple Axis Accelerometer, $9.95 (<https://www.sparkfun.com/products/12756>)
 * 3-Axis MEMS Accelerometer, $2.95 (<https://www.sparkfun.com/products/10953>)
@@ -22,3 +29,10 @@ For now, these components are just a quick overview of the types of parts we wil
 ## Power
 * 9v battery holder, $1.31 (<http://www.alliedelec.com/keystone-electronics-1295/70182304/>)
 
+## Step-Down Voltage Regulator
+* Pololu 3.3v, 500mA Step down Voltage Regulator, $4.95, (<https://www.pololu.com/product/2842>)
+
+## Switch
+* From Pololu, $1.75 (<https://www.pololu.com/product/1407>)
+
+NOTE: Look up watch dog controller for microcontroller
