@@ -29,3 +29,5 @@
 * Additional info on actuators (<http://www.robotshop.com/blog/en/how-to-make-a-robot-lesson-3-actuators-2-3703>)  
 * Statistics of Natural Hand Movements (<http://www.ncbi.nlm.nih.gov/pmc/articles/PMC2636901/>)   
 * More information on wrist (<http://www.engr.unl.edu/~idealab/widgetjungIJIE02.pdf>)   
+
+* Introduction to watchdog timers (<http://www.embedded.com/electronics-blogs/beginner-s-corner/4023849/Introduction-to-Watchdog-Timers>)
