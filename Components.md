@@ -34,5 +34,6 @@ For now, these components are just a quick overview of the types of parts we wil
 
 ## Switch
 * From Pololu, $1.75 (<https://www.pololu.com/product/1407>)
+* From Pololu, Rocker Switch, $0.75
 
 NOTE: Look up watch dog controller for microcontroller
