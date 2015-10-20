@@ -21,3 +21,6 @@
 1. **MUST**
 2. **SHOULD**
 3. **MAY**
+
+## Current Concept
+![](https://github.com/hsean/ECE-411-Practicum/blob/master/Concept%20Pictures/LD_Pic1.JPG)
