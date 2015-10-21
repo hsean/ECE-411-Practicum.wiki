@@ -12,7 +12,7 @@
  * <https://www.servocity.com/html/hs-311_standard.html#.VidHTH6rRhF> x 3
 4. Servo arms to attach to tray
  * <https://www.servocity.com/html/plastic_beams.html#.VidKvn6rRhE> x 3
- * <https://www.servocity.com/html/attachment_blocks_b__585600_.html#.VidJKH6rRhF> x 1
+ * <https://www.servocity.com/html/attachment_blocks.html#.VidRT36rRhE>  or  <https://www.servocity.com/html/attachment_blocks_b__585600_.html#.VidJKH6rRhF> x 1
 5. Servo brackets/side mount to attach servos to base
 6. Center balancing "stick?"
 7. Power supply
