@@ -9,7 +9,7 @@ For now, these components are just a quick overview of the types of parts we wil
 * ATMEGA328-PU-ND, $3.38 (<http://www.digikey.com/product-detail/en/ATMEGA328-PU/ATMEGA328-PU-ND/2271026>) 
 
 ## Servos
-
+* HS-311 Standard Servo, $7.99 (<https://www.servocity.com/html/hs-311_standard.html#.VifiWfmrTIU>)
 
 ## Servo Controllers
 * Micro Maestro 6-channel USB, $USB (<https://www.servocity.com/html/micro_maestro_6-channel_usb__6.html#.ViUYtfmrTIU>)
