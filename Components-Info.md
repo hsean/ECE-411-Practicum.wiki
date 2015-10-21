@@ -10,6 +10,8 @@ For now, these components are just a quick overview of the types of parts we wil
 
 ## Servos
 * HS-311 Standard Servo, $7.99 (<https://www.servocity.com/html/hs-311_standard.html#.VifiWfmrTIU>)
+* HS-322HD Standard Servo, $9.99 (<https://www.servocity.com/html/hs-322hd_standard_deluxe.html#.VifyRPmrTIU>)
+* Single Aluminum Servo Arm, $6.99 (<https://www.servocity.com/html/55701_single_arm.html#.Vifye_mrTIU>)
 
 ## Servo Controllers
 * Micro Maestro 6-channel USB, $USB (<https://www.servocity.com/html/micro_maestro_6-channel_usb__6.html#.ViUYtfmrTIU>)
