@@ -9,7 +9,7 @@
 1. device base
 2. device tray
 3. Servos
-* <https://www.servocity.com/html/hs-311_standard.html#.VidHTH6rRhF> x 3
+ * <https://www.servocity.com/html/hs-311_standard.html#.VidHTH6rRhF> x 3
 4. Servo arms to attach to tray
 * <https://www.servocity.com/html/plastic_beams.html#.VidKvn6rRhE> x 3
 * <https://www.servocity.com/html/attachment_blocks_b__585600_.html#.VidJKH6rRhF> x 1
