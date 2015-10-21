@@ -11,12 +11,12 @@
 3. Servos
  * <https://www.servocity.com/html/hs-311_standard.html#.VidHTH6rRhF> x 3
 4. Servo arms to attach to tray
-* <https://www.servocity.com/html/plastic_beams.html#.VidKvn6rRhE> x 3
-* <https://www.servocity.com/html/attachment_blocks_b__585600_.html#.VidJKH6rRhF> x 1
+ * <https://www.servocity.com/html/plastic_beams.html#.VidKvn6rRhE> x 3
+ * <https://www.servocity.com/html/attachment_blocks_b__585600_.html#.VidJKH6rRhF> x 1
 5. Servo brackets/side mount to attach servos to base
 6. Center balancing "stick?"
 7. Power supply
 8. System to power servos and electronics correctly
 9. Screws and Nuts
-* <https://www.servocity.com/html/6-32_socket_head_machine_screw.html>
-* <https://www.servocity.com/html/6-32_nylock_nuts_pack__632142_.html#.VidLIH6rRhE>
+ * <https://www.servocity.com/html/6-32_socket_head_machine_screw.html>
+ * <https://www.servocity.com/html/6-32_nylock_nuts_pack__632142_.html#.VidLIH6rRhE>
