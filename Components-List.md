@@ -14,6 +14,7 @@
  * <https://www.servocity.com/html/plastic_beams.html#.VidKvn6rRhE> x 3
  * <https://www.servocity.com/html/attachment_blocks.html#.VidRT36rRhE>  or  <https://www.servocity.com/html/attachment_blocks_b__585600_.html#.VidJKH6rRhF> x 1
 5. Servo brackets/side mount to attach servos to base
+ * <https://www.servocity.com/html/vertical_servo_tray.html#.VidUMX6rRhE> ?
 6. Center balancing "stick?"
 7. Power supply
 8. System to power servos and electronics correctly
