@@ -14,7 +14,7 @@ For now, these components are just a quick overview of the types of parts we wil
 * Single Aluminum Servo Arm, $6.99 (<https://www.servocity.com/html/55701_single_arm.html#.Vifye_mrTIU>)
 
 ## Servo Controllers
-* Micro Maestro 6-channel USB, $USB (<https://www.servocity.com/html/micro_maestro_6-channel_usb__6.html#.ViUYtfmrTIU>)
+* Micro Maestro 6-channel USB, $20 (<https://www.servocity.com/html/micro_maestro_6-channel_usb__6.html#.ViUYtfmrTIU>)
 * Micro Serial Servo Controller, 8 channel, no USB $20(<https://www.servocity.com/html/micro_serial_servo_controller_.html#.ViUYu_mrTIU>)
 
 ## Accelerometer
