@@ -12,19 +12,11 @@ For now, these components are just a quick overview of the types of parts we wil
 
 
 ## Servo Controllers
-* Micro Serial Servo Controller, 8 channel, no USB $20(<https://www.servocity.com/html/micro_serial_servo_controller_.html#.ViUYu_mrTIU>)
 * Micro Maestro 6-channel USB, $USB (<https://www.servocity.com/html/micro_maestro_6-channel_usb__6.html#.ViUYtfmrTIU>)
+* Micro Serial Servo Controller, 8 channel, no USB $20(<https://www.servocity.com/html/micro_serial_servo_controller_.html#.ViUYu_mrTIU>)
 
-## Accelerometers
-* Tiple Axis Accelerometer, $9.95 (<https://www.sparkfun.com/products/12756>)
-* 3-Axis MEMS Accelerometer, $2.95 (<https://www.sparkfun.com/products/10953>)
-* 3-Axis Accelerometer, $9.95 small yet solderable (<https://www.pololu.com/product/1247>)
-
-## Gyroscopes and/or accelerometers
-* Motion Processing Unit, $12.95 (<https://www.sparkfun.com/products/11234>)
-
-## Stepper Motor
-* Small Stepper Motor, $6.95 (<https://www.sparkfun.com/products/10551>)
+## Accelerometer
+* Triple Axis Accelerometer, $9.95 (<https://www.sparkfun.com/products/12756>)
 
 ## Power
 * 9v battery holder, $1.31 (<http://www.alliedelec.com/keystone-electronics-1295/70182304/>)
@@ -38,5 +30,3 @@ For now, these components are just a quick overview of the types of parts we wil
 
 ## Arm Assembly
 * From ServoCity, for arm rotation (<https://www.servocity.com/html/bronze_bushings.html#.Vifbm_lVhBc>)
-
-NOTE: Look up watch dog controller for microcontroller
