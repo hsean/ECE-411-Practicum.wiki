@@ -31,3 +31,5 @@
 * More information on wrist (<http://www.engr.unl.edu/~idealab/widgetjungIJIE02.pdf>)   
 
 * Introduction to watchdog timers (<http://www.embedded.com/electronics-blogs/beginner-s-corner/4023849/Introduction-to-Watchdog-Timers>)
+
+* How to Use a USBTiny with Atmel Studio (<http://www.crash-bang.com/using-usbtiny-with-atmelstudio/>)
