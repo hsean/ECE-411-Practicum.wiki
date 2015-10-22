@@ -36,3 +36,7 @@ For now, these components are just a quick overview of the types of parts we wil
 ## Mounting
 * Vertical Aluminum Servo Mount, $6.99 (<https://www.servocity.com/html/vertical_aluminum_mount.html#.VilMGvmrTIU>)
 * Clamps, $5.99 (<https://www.servocity.com/html/parallel_tube_clamps.html#.VilZMvmrTIU>)
+
+NOTE: Can get acrylic sheets at "TAP Plastics"
+* 2828 NE Sandy Blvd, Portland, Oregon
+* 15230 SW Sequoia Pkwy.Tigard, OR 97224
