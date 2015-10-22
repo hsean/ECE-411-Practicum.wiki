@@ -32,3 +32,6 @@ For now, these components are just a quick overview of the types of parts we wil
 
 ## Arm Assembly
 * From ServoCity, for arm rotation (<https://www.servocity.com/html/bronze_bushings.html#.Vifbm_lVhBc>)
+
+## Servo Mounts
+* Vertical Aluminum Mount, $6.99 (<https://www.servocity.com/html/vertical_aluminum_mount.html#.VilMGvmrTIU>)
