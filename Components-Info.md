@@ -40,6 +40,9 @@ For now, these components are just a quick overview of the types of parts we wil
 * Dual Side Mount, $5.99 (<https://www.servocity.com/html/90o_dual_side_mount__585470_.html#.ViqQy_mrTIU>)
 * Standard Servo Plate A, $4.99 (<https://www.servocity.com/html/standard_servo_plate_a__575112.html#.ViqS0vmrTIU>)
 * Hub Mount C, $4.49 (<https://www.servocity.com/html/90o_hub_mount_c__545408_.html#.ViqTbfmrTIU>)
+* Standoffs & Spacers (<https://www.servocity.com/html/standoffs___spacers.html>)
+
+**NOTE:** Look into using 2 ball bearings with a threaded rod
 
 ## AVR Dragon Setup
 * Pinout: (<http://www.atmel.com/webdoc/avrdragon/avrdragon.SCKT3200A2.html>)
