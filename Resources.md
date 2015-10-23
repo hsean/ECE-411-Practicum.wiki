@@ -21,6 +21,7 @@
 * Center Arm with 2 servos (<https://www.youtube.com/watch?v=T0SFAdPUUYs>)
 * Self Balancing Table (<https://www.youtube.com/watch?v=5uR34U1qc-Q>)
 * Balancing Ball on Plate (<https://www.youtube.com/watch?v=K-F_T59ZDPw>)
+* Another Ball Balancing Table (<https://www.youtube.com/watch?v=uERF6D37E_o>)
 * Robot that follows mouse cursor (<http://www.instructables.com/id/Building-a-robot-that-follows-your-mouse-cursor/>)
 
 ## Additional Info
