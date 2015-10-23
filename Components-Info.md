@@ -37,6 +37,7 @@ For now, these components are just a quick overview of the types of parts we wil
 * Vertical Aluminum Servo Mount, $6.99 (<https://www.servocity.com/html/vertical_aluminum_mount.html#.VilMGvmrTIU>)
 * Clamps, $5.99 (<https://www.servocity.com/html/parallel_tube_clamps.html#.VilZMvmrTIU>)
 * Beam Crossover Adapter, $2.99 (<https://www.servocity.com/html/beam_crossover_adaptor_a__5854.html#.VilfqfmrTIU>)
+* Dual Side Mount, $5.99 (<https://www.servocity.com/html/90o_dual_side_mount__585470_.html#.ViqQy_mrTIU>)
 
 ## AVR Dragon Setup
 * Pinout: (<http://www.atmel.com/webdoc/avrdragon/avrdragon.SCKT3200A2.html>)
