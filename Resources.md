@@ -4,6 +4,7 @@
 * How to use an accelerometer (<http://physics.rutgers.edu/~aatish/teach/srr/workshop3.pdf>)  
 * Atmel AVR Programming (<https://www.youtube.com/watch?v=XyHctU31vas>)
 * MPU 6000 Video (<https://www.youtube.com/watch?v=UZbJtEEisgM>)
+* Servos and Pivots, Tetrix Primer (<http://www.education.rec.ri.cmu.edu/products/getting_started_tetrix/basics/tetrix_primer/servos_pivots.pdf>)
 
 ## Accelerometors
 * Breakout board (<https://www.youtube.com/watch?t=8&v=tXgxkwRfzqY>)  
