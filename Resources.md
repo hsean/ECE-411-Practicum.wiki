@@ -17,10 +17,11 @@
 * Programming an atmel microcontroller example (<https://www.youtube.com/watch?v=XyHctU31vas>)
 * Controling servos with microcontroller (<https://www.youtube.com/watch?v=dmjvHvw3Rc8>)
 
-## Similar/Same Ideas as our Project
+## Other Projects with Useful Ideas
 * Center Arm with 2 servos (<https://www.youtube.com/watch?v=T0SFAdPUUYs>)
 * Self Balancing Table (<https://www.youtube.com/watch?v=5uR34U1qc-Q>)
 * Balancing Ball on Plate (<https://www.youtube.com/watch?v=K-F_T59ZDPw>)
+* Robot that follows mouse cursor (<http://www.instructables.com/id/Building-a-robot-that-follows-your-mouse-cursor/>)
 
 ## Additional Info
 * Difference between an accelerometer vs. gyroscope (<http://www.livescience.com/40103-accelerometer-vs-gyroscope.html>)
