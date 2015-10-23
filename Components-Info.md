@@ -38,6 +38,8 @@ For now, these components are just a quick overview of the types of parts we wil
 * Clamps, $5.99 (<https://www.servocity.com/html/parallel_tube_clamps.html#.VilZMvmrTIU>)
 * Beam Crossover Adapter, $2.99 (<https://www.servocity.com/html/beam_crossover_adaptor_a__5854.html#.VilfqfmrTIU>)
 * Dual Side Mount, $5.99 (<https://www.servocity.com/html/90o_dual_side_mount__585470_.html#.ViqQy_mrTIU>)
+* Standard Servo Plate A, $4.99 (<https://www.servocity.com/html/standard_servo_plate_a__575112.html#.ViqS0vmrTIU>)
+* Hub Mount C, $4.49 (<https://www.servocity.com/html/90o_hub_mount_c__545408_.html#.ViqTbfmrTIU>)
 
 ## AVR Dragon Setup
 * Pinout: (<http://www.atmel.com/webdoc/avrdragon/avrdragon.SCKT3200A2.html>)
