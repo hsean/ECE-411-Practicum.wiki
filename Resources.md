@@ -24,6 +24,12 @@
 * Another Ball Balancing Table (<https://www.youtube.com/watch?v=uERF6D37E_o>)
 * Robot that follows mouse cursor (<http://www.instructables.com/id/Building-a-robot-that-follows-your-mouse-cursor/>)
 
+## Stores
+* Servo City (<https://www.servocity.com/>)
+* Lynxmotion (<http://www.lynxmotion.com/>)
+* Springfix Linkages (<http://www.springfixlinkages.com/en>)
+* TAP Plastics (<http://www.tapplastics.com/>)
+
 ## Additional Info
 * Difference between an accelerometer vs. gyroscope (<http://www.livescience.com/40103-accelerometer-vs-gyroscope.html>)
 
