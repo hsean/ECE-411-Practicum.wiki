@@ -2,9 +2,10 @@
 
 ### PROJECT MEMBERS
 * Alhaddad, Waleed <alhad@pdx.edu>
+* Griffin, Taylor <griffin.taylorb@gmail.com>
 * Hendrickson, Sean <hsean@pdx.edu>
 * Steele, Adrian <steelead@pdx.edu>
-* Taylor, Griffin <griffin.taylorb@gmail.com>
+
 
 ### DEVELOPMENT TOOLS
 * Revision control: Github/GIT
