@@ -45,7 +45,9 @@ For now, these components are just a quick overview of the types of parts we wil
 
 **NOTE:** Look into using 2 ball bearings with a threaded rod   
 **NOTE:** Keyword for google search is "Ball Pivot"   
-**NOTE:** Keyword for google search is "Ball and Socket Joint"   
+**NOTE:** Keyword for google search is "Ball and Socket Joint"      
+**NOTE:** thread I am looking into (<http://forums.parallax.com/discussion/80731/need-help-finding-small-ball-and-socket-joints>)   
+
 
 ## AVR Dragon Setup
 * Pinout: (<http://www.atmel.com/webdoc/avrdragon/avrdragon.SCKT3200A2.html>)
