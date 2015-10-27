@@ -41,6 +41,7 @@ For now, these components are just a quick overview of the types of parts we wil
 * Standard Servo Plate A, $4.99 (<https://www.servocity.com/html/standard_servo_plate_a__575112.html#.ViqS0vmrTIU>)
 * Hub Mount C, $4.49 (<https://www.servocity.com/html/90o_hub_mount_c__545408_.html#.ViqTbfmrTIU>)
 * Standoffs & Spacers (<https://www.servocity.com/html/standoffs___spacers.html>)
+* 2 DOF Joint (<http://www.igus.eu/wpck/10084/2_DOF_oscillatory_rotating?C=DE&L=en>)
 
 **NOTE:** Look into using 2 ball bearings with a threaded rod
 
