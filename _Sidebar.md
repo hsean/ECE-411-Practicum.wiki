@@ -1,7 +1,18 @@
 [**HOME**](https://github.com/hsean/ECE-411-Practicum/wiki)  
-**PROJECT DOCUMENTATION**     
-* [**HW2/Project Proposol**](https://github.com/hsean/ECE-411-Practicum/blob/master/ECE%20411%20HW02.pdf)  
-* [**Design Specification**](https://github.com/hsean/ECE-411-Practicum/blob/master/DesignSpecification.pdf)   
-* [**Weekly Progress Reports**](https://github.com/hsean/ECE-411-Practicum/blob/master/WPR.txt)
 
-[**RESOURCES**](https://github.com/hsean/ECE-411-Practicum/wiki/Resources)
+**COMPONENT INFORMATION**  
+* [**Component Info**](https://github.com/hsean/ECE-411-Practicum/wiki/Components-Info)   
+* [**Component List**](https://github.com/hsean/ECE-411-Practicum/wiki/Components-List) 
+ 
+**DATASHEETS**
+* [**Atmel ATMEGA328-PU**](https://github.com/hsean/ECE-411-Practicum/tree/master/DataSheets/MicroController)   
+* [**MMA8452 Accelerometer**](https://github.com/hsean/ECE-411-Practicum/blob/master/DataSheets/Accelerometer/MMA8452Q-rev8.1.pdf)
+* [**Accelerometer Breakout Board**](https://github.com/hsean/ECE-411-Practicum/blob/master/DataSheets/Accelerometer/MMA8452Q%20Accelerometer%20Breakout%20Hookup%20Guide.pdf)
+* [**Pololu Maestro Servo Controller**](https://github.com/hsean/ECE-411-Practicum/blob/master/DataSheets/ServoController/Mini%20Maestro%20Servo%20Controller.pdf)
+
+**COURSE ASSIGNMENTS**     
+* [**HW2/Project Proposol**](https://github.com/hsean/ECE-411-Practicum/blob/master/ECE%20411%20HW02.pdf)  
+* [**Design Specification**](https://github.com/hsean/ECE-411-Practicum/blob/master/DesignSpecification.pdf)    
+* [**Weekly Progress Reports**](https://github.com/hsean/ECE-411-Practicum/blob/master/WPR.txt)  
+
+[**RESOURCES**](https://github.com/hsean/ECE-411-Practicum/wiki/Resources)  
