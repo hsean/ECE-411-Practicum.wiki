@@ -1,1 +1,2 @@
-[Design Specification](https://github.com/hsean/ECE-411-Practicum/blob/master/DesignSpecification.pdf)
+[**Design Specification**](https://github.com/hsean/ECE-411-Practicum/blob/master/DesignSpecification.pdf)   
+[**Weekly Progress Reports**](https://github.com/hsean/ECE-411-Practicum/blob/master/WPR.txt)
