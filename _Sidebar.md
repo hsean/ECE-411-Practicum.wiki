@@ -9,7 +9,7 @@
 * [**MMA8452 Accelerometer**](https://github.com/hsean/ECE-411-Practicum/blob/master/DataSheets/Accelerometer/MMA8452Q-rev8.1.pdf)
 * [**Accelerometer Breakout Board**](https://github.com/hsean/ECE-411-Practicum/blob/master/DataSheets/Accelerometer/MMA8452Q%20Accelerometer%20Breakout%20Hookup%20Guide.pdf)
 * [**Pololu Maestro Servo Controller**](https://github.com/hsean/ECE-411-Practicum/blob/master/DataSheets/ServoController/Mini%20Maestro%20Servo%20Controller.pdf)
-* [**Pololu Voltage Regulator**](https://github.com/hsean/ECE-411-Practicum/blob/master/DataSheets/Voltage%20Regulator/isl85415-datasheet.pdf)  
+* [**Voltage Regulator**](https://github.com/hsean/ECE-411-Practicum/blob/master/DataSheets/Voltage%20Regulator/isl85415-datasheet.pdf)  
 
 **COURSE ASSIGNMENTS**     
 * [**HW2/Project Proposol**](https://github.com/hsean/ECE-411-Practicum/blob/master/ECE%20411%20HW02.pdf)  
