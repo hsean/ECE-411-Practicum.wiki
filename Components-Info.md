@@ -44,6 +44,7 @@ For now, these components are just a quick overview of the types of parts we wil
 * 2 DOF Joint (<http://www.igus.eu/wpck/10084/2_DOF_oscillatory_rotating?C=DE&L=en>)
 
 **NOTE:** Look into using 2 ball bearings with a threaded rod
+**NOTE:** Keyword for google search is "Ball Pivot"
 
 ## AVR Dragon Setup
 * Pinout: (<http://www.atmel.com/webdoc/avrdragon/avrdragon.SCKT3200A2.html>)
