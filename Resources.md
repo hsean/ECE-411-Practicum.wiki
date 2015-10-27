@@ -22,6 +22,7 @@
 * Self Balancing Table (<https://www.youtube.com/watch?v=5uR34U1qc-Q>)
 * Balancing Ball on Plate (<https://www.youtube.com/watch?v=K-F_T59ZDPw>)
 * Another Ball Balancing Table (<https://www.youtube.com/watch?v=uERF6D37E_o>)
+* A very clear Ball Balancing Table (<https://www.youtube.com/watch?v=j4OmVLc_oDw>)
 * Robot that follows mouse cursor (<http://www.instructables.com/id/Building-a-robot-that-follows-your-mouse-cursor/>)
 
 ## Stores
