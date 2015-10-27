@@ -42,6 +42,7 @@ For now, these components are just a quick overview of the types of parts we wil
 * Hub Mount C, $4.49 (<https://www.servocity.com/html/90o_hub_mount_c__545408_.html#.ViqTbfmrTIU>)
 * Standoffs & Spacers (<https://www.servocity.com/html/standoffs___spacers.html>)
 * 2 DOF Joint (<http://www.igus.eu/wpck/10084/2_DOF_oscillatory_rotating?C=DE&L=en>)
+* Ball Joints!!! (<http://www.schmalz.com/np/pg/produkte?hier=155-156-194-40>)
 
 **NOTE:** Look into using 2 ball bearings with a threaded rod   
 **NOTE:** Keyword for google search is "Ball Pivot"   
