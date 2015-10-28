@@ -18,6 +18,7 @@
 * Controling servos with microcontroller (<https://www.youtube.com/watch?v=dmjvHvw3Rc8>)
 
 ## Other Projects with Useful Ideas
+* Lightweight Self Leveling Table (<https://www.youtube.com/watch?v=ZrZodwEHjew>)
 * Center Arm with 2 servos (<https://www.youtube.com/watch?v=T0SFAdPUUYs>)
 * Self Balancing Table (<https://www.youtube.com/watch?v=5uR34U1qc-Q>)
 * Balancing Ball on Plate (<https://www.youtube.com/watch?v=K-F_T59ZDPw>)
