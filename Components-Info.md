@@ -51,6 +51,7 @@ For now, these components are just a quick overview of the types of parts we wil
 
 ## LED Light Display
 * LED Strip, $17 (<http://www.adafruit.com/products/1460?gclid=CKHO0ae28sgCFc5hfgod_gMK3Q>)
+* 8-LED Strip, $6 (<http://www.adafruit.com/products/1426?gclid=CLaH4u678sgCFU1hfgodO7sBrg>)
 
 ## AVR Dragon Setup
 * Pinout: (<http://www.atmel.com/webdoc/avrdragon/avrdragon.SCKT3200A2.html>)
