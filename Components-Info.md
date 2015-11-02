@@ -49,6 +49,8 @@ For now, these components are just a quick overview of the types of parts we wil
 **NOTE:** Keyword for google search is "Ball and Socket Joint"      
 **NOTE:** thread I am looking into (<http://forums.parallax.com/discussion/80731/need-help-finding-small-ball-and-socket-joints>)   
 
+## LED Light Display
+* LED Strip, $17 (<http://www.adafruit.com/products/1460?gclid=CKHO0ae28sgCFc5hfgod_gMK3Q>)
 
 ## AVR Dragon Setup
 * Pinout: (<http://www.atmel.com/webdoc/avrdragon/avrdragon.SCKT3200A2.html>)
