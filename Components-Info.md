@@ -1,26 +1,24 @@
 For now, these components are just a quick overview of the types of parts we will need.  
 (e.g. microprocessor, accelerometer, gyroscope)
 
-[GoogleTest](www.google.com)
-
 ## AVR Programmer
 * [Pocket AVR Programmer](https://www.sparkfun.com/products/9825), $14.95
-* AVR Programming Cable, $1.95 (<https://www.sparkfun.com/products/9215>)
+* [AVR Programming Cable](https://www.sparkfun.com/products/9215), $1.95 
 
 ## Microcontrollers
-* ATMEGA328-PU-ND, $3.38 (<http://www.digikey.com/product-detail/en/ATMEGA328-PU/ATMEGA328-PU-ND/2271026>) 
+* [ATMEGA328-PU-ND](http://www.digikey.com/product-detail/en/ATMEGA328-PU/ATMEGA328-PU-ND/2271026), $3.38  
 
 ## Servos
-* HS-311 Standard Servo, $7.99 (<https://www.servocity.com/html/hs-311_standard.html#.VifiWfmrTIU>)
-* HS-322HD Standard Servo, $9.99 (<https://www.servocity.com/html/hs-322hd_standard_deluxe.html#.VifyRPmrTIU>)
-* Single Aluminum Servo Arm, $6.99 (<https://www.servocity.com/html/55701_single_arm.html#.Vifye_mrTIU>)
+* [HS-311 Standard Servo](https://www.servocity.com/html/hs-311_standard.html#.VifiWfmrTIU), $7.99
+* [HS-322HD Standard Servo](https://www.servocity.com/html/hs-322hd_standard_deluxe.html#.VifyRPmrTIU), $9.99 
+* [Single Aluminum Servo Arm](https://www.servocity.com/html/55701_single_arm.html#.Vifye_mrTIU), $6.99 
 
 ## Servo Controllers
-* Micro Maestro 6-channel USB, $20 (<https://www.servocity.com/html/micro_maestro_6-channel_usb__6.html#.ViUYtfmrTIU>)
-* Micro Serial Servo Controller, 8 channel, no USB $20(<https://www.servocity.com/html/micro_serial_servo_controller_.html#.ViUYu_mrTIU>)
+* [Micro Maestro 6-channel USB](https://www.servocity.com/html/micro_maestro_6-channel_usb__6.html#.ViUYtfmrTIU), $20 
+* [Micro Serial Servo Controller](https://www.servocity.com/html/micro_serial_servo_controller_.html#.ViUYu_mrTIU), 8 channel, no USB $20
 
 ## Accelerometer
-* Triple Axis Accelerometer, $9.95 (<https://www.sparkfun.com/products/12756>)
+* [Triple Axis Accelerometer](https://www.sparkfun.com/products/12756), $9.95 
 
 ## Power
 * 9v battery holder, $1.31 (<http://www.alliedelec.com/keystone-electronics-1295/70182304/>)
