@@ -50,7 +50,8 @@ For now, these components are just a quick overview of the types of parts we wil
 **NOTE:** thread I am looking into (<http://forums.parallax.com/discussion/80731/need-help-finding-small-ball-and-socket-joints>)   
 
 ## LED Light Display
-* LED Strip, $17 (<http://www.adafruit.com/products/1460?gclid=CKHO0ae28sgCFc5hfgod_gMK3Q>)
+* LED Strip NeoPixel, $17 (<http://www.adafruit.com/products/1460?gclid=CKHO0ae28sgCFc5hfgod_gMK3Q>)
+* LED Strip Dotstar, $20 (<http://www.adafruit.com/products/2237>)
 * 8-LED Strip, $6 (<http://www.adafruit.com/products/1426?gclid=CLaH4u678sgCFU1hfgodO7sBrg>)
 
 ## AVR Dragon Setup
