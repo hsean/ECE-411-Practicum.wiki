@@ -8,6 +8,10 @@ For now, these components are just a quick overview of the types of parts we wil
 ## Microcontrollers
 * [ATMEGA328-PU-ND](http://www.digikey.com/product-detail/en/ATMEGA328-PU/ATMEGA328-PU-ND/2271026), $3.38  
 
+## External Crystal
+* [16MHz Crystal](https://www.sparkfun.com/products/536), $1
+NOTE: Needs two 22pF Bypass Caps, $0.25
+
 ## Servos
 * [HS-311 Standard Servo](https://www.servocity.com/html/hs-311_standard.html#.VifiWfmrTIU), $7.99
 * [HS-322HD Standard Servo](https://www.servocity.com/html/hs-322hd_standard_deluxe.html#.VifyRPmrTIU), $9.99 
