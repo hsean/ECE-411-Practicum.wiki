@@ -7,9 +7,9 @@
 * [Servos and Pivots, Tetrix Primer](http://www.education.rec.ri.cmu.edu/products/getting_started_tetrix/basics/tetrix_primer/servos_pivots.pdf)
 
 ## Accelerometors
-* Breakout board (<https://www.youtube.com/watch?t=8&v=tXgxkwRfzqY>)  
-* Another Example with LCD (<https://www.youtube.com/watch?v=3n0BZv3cCQg>)  
-* Article "Using Gravity to Estimate Accelerometer Orientation" (<http://www.computer.org/csdl/proceedings/iswc/2003/2034/00/20340252.pdf>)  
+* [Breakout board](https://www.youtube.com/watch?t=8&v=tXgxkwRfzqY)  
+* [Another Example with LCD](https://www.youtube.com/watch?v=3n0BZv3cCQg)  
+* [Article "Using Gravity to Estimate Accelerometer Orientation"] (http://www.computer.org/csdl/proceedings/iswc/2003/2034/00/20340252.pdf)  
 
 ## Microcontrollers
 * [What is a Microcontroller](https://www.youtube.com/watch?v=jKT4H0bstH8)
@@ -45,7 +45,5 @@
 * [Additional info on actuators](http://www.robotshop.com/blog/en/how-to-make-a-robot-lesson-3-actuators-2-3703)  
 * [Statistics of Natural Hand Movements](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC2636901/)   
 * [More information on wrist](http://www.engr.unl.edu/~idealab/widgetjungIJIE02.pdf)   
-
 * [Introduction to watchdog timers](http://www.embedded.com/electronics-blogs/beginner-s-corner/4023849/Introduction-to-Watchdog-Timers)
-
 * [How to Use a USBTiny with Atmel Studio](http://www.crash-bang.com/using-usbtiny-with-atmelstudio/)
