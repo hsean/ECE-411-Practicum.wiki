@@ -53,6 +53,7 @@ For now, these components are just a quick overview of the types of parts we wil
 * [LED Strip NeoPixel](http://www.adafruit.com/products/1460?gclid=CKHO0ae28sgCFc5hfgod_gMK3Q), $17 
 * [LED Strip Dotstar](http://www.adafruit.com/products/2237), $20 
 * [8-LED Strip](http://www.adafruit.com/products/1426?gclid=CLaH4u678sgCFU1hfgodO7sBrg), $6 
+* [7-LED Breakout](https://www.adafruit.com/products/2226), $6  
 
 ## AVR Dragon Setup
 * Pinout: (<http://www.atmel.com/webdoc/avrdragon/avrdragon.SCKT3200A2.html>)
