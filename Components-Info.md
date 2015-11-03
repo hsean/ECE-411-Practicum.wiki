@@ -1,8 +1,10 @@
 For now, these components are just a quick overview of the types of parts we will need.  
 (e.g. microprocessor, accelerometer, gyroscope)
 
+[GoogleTest](www.google.com)
+
 ## AVR Programmer
-* Pocket AVR Programmer, $14.95 (<https://www.sparkfun.com/products/9825>)
+* [Pocket AVR Programmer](https://www.sparkfun.com/products/9825), $14.95
 * AVR Programming Cable, $1.95 (<https://www.sparkfun.com/products/9215>)
 
 ## Microcontrollers
