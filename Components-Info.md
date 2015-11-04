@@ -10,7 +10,7 @@ For now, these components are just a quick overview of the types of parts we wil
 
 ## External Crystal
 * [16MHz Crystal](https://www.sparkfun.com/products/536), $1
-NOTE: Needs two 22pF Bypass Caps, $0.25
+NOTE: Needs two 22pF Bypass Caps, $0.25    
 ![](https://github.com/hsean/ECE-411-Practicum/tree/master/Pictures/References)
 
 ## Servos
