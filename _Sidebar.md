@@ -14,6 +14,8 @@
 **COURSE ASSIGNMENTS**     
 * [**Project Proposol**](https://github.com/hsean/ECE-411-Practicum/blob/master/ECE411_T04_ProjectProposal.pdf)  
 * [**Design Specification**](https://github.com/hsean/ECE-411-Practicum/blob/master/ECE411_T04_DesignSpecification.pdf)    
-* [**Weekly Progress Reports**](https://github.com/hsean/ECE-411-Practicum/blob/master/WPR.txt)  
+* [**Weekly Progress Reports**](https://github.com/hsean/ECE-411-Practicum/blob/master/WPR.txt) 
+* [**Gantt Chart [PDF]**](https://github.com/hsean/ECE-411-Practicum/blob/master/Gantt%20Chart/Team_04_Project_Plan.pdf)    
+* [**Gantt Chart [MICROSOFT PROJECT]**](https://github.com/hsean/ECE-411-Practicum/blob/master/Gantt%20Chart/Team_04_Project_Plan.mpp)   
 
 [**RESOURCES**](https://github.com/hsean/ECE-411-Practicum/wiki/Resources)  
