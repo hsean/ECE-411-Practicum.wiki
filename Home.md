@@ -9,10 +9,10 @@
 
 ### DEVELOPMENT TOOLS
 * Revision control: Github/GIT
-* Gantt charts: GanttProject
+* Gantt charts: Microsoft Project
 * CAD: EAGLE CAD, Solidworks
 * CAM: gerbv (used for viewing manufacturing file)
-* Programming: Visual Studio, Notepad++
+* Programming: Atmel Studio
 
 ### IDEA GENERATION
 * AdaFruit (<http://www.adafruit.com>)
