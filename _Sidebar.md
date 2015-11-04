@@ -12,7 +12,7 @@
 * [**Voltage Regulator**](https://github.com/hsean/ECE-411-Practicum/blob/master/DataSheets/Voltage%20Regulator/isl85415-datasheet.pdf)  
 
 **COURSE ASSIGNMENTS**     
-* [**HW2/Project Proposol**](https://github.com/hsean/ECE-411-Practicum/blob/master/ECE%20411%20HW02.pdf)  
+* [**Project Proposol**](https://github.com/hsean/ECE-411-Practicum/blob/master/ECE411_T04_ProjectProposal.pdf)  
 * [**Design Specification**](https://github.com/hsean/ECE-411-Practicum/blob/master/DesignSpecification.pdf)    
 * [**Weekly Progress Reports**](https://github.com/hsean/ECE-411-Practicum/blob/master/WPR.txt)  
 
