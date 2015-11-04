@@ -13,7 +13,7 @@
 
 **COURSE ASSIGNMENTS**     
 * [**Project Proposol**](https://github.com/hsean/ECE-411-Practicum/blob/master/ECE411_T04_ProjectProposal.pdf)  
-* [**Design Specification**](https://github.com/hsean/ECE-411-Practicum/blob/master/DesignSpecification.pdf)    
+* [**Design Specification**](https://github.com/hsean/ECE-411-Practicum/blob/master/ECE411_T04_DesignSpecification.pdf)    
 * [**Weekly Progress Reports**](https://github.com/hsean/ECE-411-Practicum/blob/master/WPR.txt)  
 
 [**RESOURCES**](https://github.com/hsean/ECE-411-Practicum/wiki/Resources)  
