@@ -1,4 +1,4 @@
-# ECE 411 T04 Practicum wiki!
+# ECE 411 Practicum wiki! Team 04
 
 ### PROJECT MEMBERS
 * Alhaddad, Waleed <alhad@pdx.edu>
