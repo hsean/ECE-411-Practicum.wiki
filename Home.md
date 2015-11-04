@@ -19,4 +19,4 @@
 * SparkFun Electronics (<http://www.sparkfun.com>)
 
 ## Current Concept
-![](https://github.com/hsean/ECE-411-Practicum/blob/master/Concept%20Pictures/LD_Pic1.JPG)
+![](https://github.com/hsean/ECE-411-Practicum/blob/master/Pictures/LD_Pic1.JPG)
