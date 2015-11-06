@@ -4,8 +4,7 @@
 * [How to use an accelerometer](http://physics.rutgers.edu/~aatish/teach/srr/workshop3.pdf)  
 * [Atmel AVR Programming](https://www.youtube.com/watch?v=XyHctU31vas)
 * [MPU 6000 Video](https://www.youtube.com/watch?v=UZbJtEEisgM)
-* [Servos and Pivots, Tetrix Primer](http://www.education.rec.ri.cmu.edu/products/getting_started_tetrix/basics/tetrix_primer/servos_pivots.pdf)
-* [How to Program an 8-bit Microcontroller Using C Language](http://www.atmel.com/images/avr_3_04.pdf)  
+* [Servos and Pivots, Tetrix Primer](http://www.education.rec.ri.cmu.edu/products/getting_started_tetrix/basics/tetrix_primer/servos_pivots.pdf) 
 
 ## Accelerometors
 * [Breakout board](https://www.youtube.com/watch?t=8&v=tXgxkwRfzqY)  
@@ -14,6 +13,7 @@
 
 ## Microcontrollers
 * [What is a Microcontroller](https://www.youtube.com/watch?v=jKT4H0bstH8)
+* [How to Program an 8-bit Microcontroller Using C Language](http://www.atmel.com/images/avr_3_04.pdf) 
 * [Introduction to programming a Microcontroller](https://www.youtube.com/watch?v=FwBdO-dCd0E)
 * [Programming an atmel microcontroller example](https://www.youtube.com/watch?v=XyHctU31vas)
 * [Controling servos with microcontroller](https://www.youtube.com/watch?v=dmjvHvw3Rc8)
