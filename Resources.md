@@ -5,7 +5,8 @@
 * [Atmel AVR Programming](https://www.youtube.com/watch?v=XyHctU31vas)
 * [MPU 6000 Video](https://www.youtube.com/watch?v=UZbJtEEisgM)
 * [Servos and Pivots, Tetrix Primer](http://www.education.rec.ri.cmu.edu/products/getting_started_tetrix/basics/tetrix_primer/servos_pivots.pdf)
-* [How to Program an 8-bit Microcontroller Using C Language](http://www.atmel.com/images/avr_3_04.pdf)
+* [How to Program an 8-bit Microcontroller Using C Language](http://www.atmel.com/images/avr_3_04.pdf)  
+
 ## Accelerometors
 * [Breakout board](https://www.youtube.com/watch?t=8&v=tXgxkwRfzqY)  
 * [Another Example with LCD](https://www.youtube.com/watch?v=3n0BZv3cCQg)  
