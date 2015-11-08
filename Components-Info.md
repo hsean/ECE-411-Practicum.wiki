@@ -39,6 +39,7 @@ For now, these components are just a quick overview of the types of parts we wil
 * [2-56 Ball Linkage](https://www.servocity.com/html/2-56_heavy_duty__585706_.html#.Vj6xM_mrQuU)
 * [#4 Aluminum Standoffs](https://www.servocity.com/html/4-40_aluminum_standoffs__round.html), $0.47 (NOTE: .75")
 * [#4 Nylon Spacers](https://www.servocity.com/html/_4_nylon_spacer.html), $0.21 (NOTE: .125")
+* [Mounting Tape](https://www.servocity.com/html/mounting_tape.html#.Vj6xrfmrQuV)
 
  
 ## LED Light Display 
