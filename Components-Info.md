@@ -45,7 +45,9 @@ For now, these components are just a quick overview of the types of parts we wil
 * [2-56 x 3/8" Screws](https://www.servocity.com/html/2-56_pan_head_phillips_machine.html), $0.08
 * [4-40 x 3/8" Screws - Flathead](https://www.servocity.com/html/4-40_flat_head_phillips_machin.html), $0.12
 * [6-32 x 3/8" Screws](https://www.servocity.com/html/6-32_pan_head_phillips_machine.html), $0.06
- 
+* [Washers](https://www.servocity.com/html/zinc-plated_standard_washers.html), $0.05
+* [Machine Screw Nuts](https://www.servocity.com/html/machine_screw_hex_nuts.html), $0.05
+
 ## LED Light Display 
 * [LED Strip Dotstar](http://www.adafruit.com/products/2237), $20  
 
