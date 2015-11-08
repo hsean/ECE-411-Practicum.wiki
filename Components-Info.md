@@ -28,7 +28,7 @@ For now, these components are just a quick overview of the types of parts we wil
 
 ## Switch
 * From [Pololu](https://www.pololu.com/product/1407), $1.75
-* From Pololu, Rocker Switch, $0.75
+* From [Pololu](https://www.pololu.com/product/1406), Rocker Switch, $0.75
 
 ## Arm Assembly
 * From [ServoCity, for arm rotation](https://www.servocity.com/html/bronze_bushings.html#.Vifbm_lVhBc)
