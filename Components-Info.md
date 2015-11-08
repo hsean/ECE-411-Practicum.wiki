@@ -36,8 +36,10 @@ For now, these components are just a quick overview of the types of parts we wil
 ## Mounting
 * [Standard Servo Plate A](https://www.servocity.com/html/standard_servo_plate_a__575112.html#.ViqS0vmrTIU), $4.99 
 * [Hub Mount C](https://www.servocity.com/html/90o_hub_mount_c__545408_.html#.ViqTbfmrTIU), $4.49 
+* [2-56 Ball Linkage](https://www.servocity.com/html/2-56_heavy_duty__585706_.html#.Vj6xM_mrQuU)
 * [#4 Aluminum Standoffs](https://www.servocity.com/html/4-40_aluminum_standoffs__round.html), $0.47 (NOTE: .75")
 * [#4 Nylon Spacers](https://www.servocity.com/html/_4_nylon_spacer.html), $0.21 (NOTE: .125")
+
  
 ## LED Light Display 
 * [LED Strip Dotstar](http://www.adafruit.com/products/2237), $20  
