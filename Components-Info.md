@@ -41,6 +41,8 @@ For now, these components are just a quick overview of the types of parts we wil
 * [#4 Nylon Spacers](https://www.servocity.com/html/_4_nylon_spacer.html), $0.21 (NOTE: .125")
 * [Mounting Tape](https://www.servocity.com/html/mounting_tape.html#.Vj6xrfmrQuV)
 
+## Hardware
+* [2-56 x 3/8" Screws ](https://www.servocity.com/html/2-56_pan_head_phillips_machine.html), $0.08
  
 ## LED Light Display 
 * [LED Strip Dotstar](http://www.adafruit.com/products/2237), $20  
