@@ -19,7 +19,7 @@
 * SparkFun Electronics (<http://www.sparkfun.com>)
 
 ## CONCEPT A
-![](https://github.com/hsean/ECE-411-Practicum/blob/master/Concept%20Pictures/Concept5_Render3.JPG)
+![](https://github.com/hsean/ECE-411-Practicum/blob/master/Concept%20Pictures/Concept5_Render2.JPG)
 
 ## CONCEPT B
 ![](https://github.com/hsean/ECE-411-Practicum/blob/master/Concept%20Pictures/Concept6_Render3.JPG)
