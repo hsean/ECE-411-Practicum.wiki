@@ -18,8 +18,11 @@
 * AdaFruit (<http://www.adafruit.com>)
 * SparkFun Electronics (<http://www.sparkfun.com>)
 
-## CURRENT CONCEPT
+## CONCEPT A
 ![](https://github.com/hsean/ECE-411-Practicum/blob/master/Concept%20Pictures/Concept5_Render3.JPG)
+
+## CONCEPT B
+![](https://github.com/hsean/ECE-411-Practicum/blob/master/Concept%20Pictures/Concept6_Render3.JPG)
 
 ## INITIAL CONCEPT
 ![](https://github.com/hsean/ECE-411-Practicum/blob/master/Pictures/LD_Pic1.JPG)
