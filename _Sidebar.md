@@ -17,5 +17,6 @@
 * [**Weekly Progress Reports**](https://github.com/hsean/ECE-411-Practicum/blob/master/WPR.txt) 
 * [**Gantt Chart [.pdf]**](https://github.com/hsean/ECE-411-Practicum/blob/master/Gantt%20Chart/Team_04_Project_Plan.pdf)    
 * [**Gantt Chart [.mpp]**](https://github.com/hsean/ECE-411-Practicum/blob/master/Gantt%20Chart/Team_04_Project_Plan.mpp)   
+* [**System Design and Modeling**](https://github.com/hsean/ECE-411-Practicum/blob/master/Block%20Diagram/HW5_BlockDiagrams.pdf)
 
 [**RESOURCES**](https://github.com/hsean/ECE-411-Practicum/wiki/Resources)  
