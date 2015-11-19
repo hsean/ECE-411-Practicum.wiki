@@ -1,5 +1,8 @@
 [**HOME**](https://github.com/hsean/ECE-411-Practicum/wiki)  
 
+**PROJECT GUIDES**  
+* [**Uploading to ATMEGA using Atmel Studio**](https://github.com/hsean/ECE-411-Practicum/wiki/Components-Info)  
+
 **COMPONENT INFORMATION**  
 * [**Component Info**](https://github.com/hsean/ECE-411-Practicum/wiki/Components-Info)   
 * [**Component List**](https://github.com/hsean/ECE-411-Practicum/wiki/Components-List) 
