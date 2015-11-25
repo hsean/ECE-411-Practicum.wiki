@@ -18,6 +18,7 @@
 * [Introduction to programming a Microcontroller](https://www.youtube.com/watch?v=FwBdO-dCd0E)
 * [Programming an atmel microcontroller example](https://www.youtube.com/watch?v=XyHctU31vas)
 * [Controling servos with microcontroller](https://www.youtube.com/watch?v=dmjvHvw3Rc8)
+* [AVR Dragon to ATmega328 pinout](http://www.atmel.com/webdoc/avrdragon/avrdragon.SCKT3200A2.html)
 
 ## Other Projects with Useful Ideas
 * [Lightweight Self Leveling Table](https://www.youtube.com/watch?v=ZrZodwEHjew)
