@@ -5,6 +5,7 @@
 * [Atmel AVR Programming](https://www.youtube.com/watch?v=XyHctU31vas)
 * [MPU 6000 Video](https://www.youtube.com/watch?v=UZbJtEEisgM)
 * [Servos and Pivots, Tetrix Primer](http://www.education.rec.ri.cmu.edu/products/getting_started_tetrix/basics/tetrix_primer/servos_pivots.pdf) 
+* [Laser cutting from solidworks tutorial](http://www.instructables.com/id/Tutorial-Laser-Cutting-from-Solidworks/)   
 
 ## Accelerometors
 * [Breakout board](https://www.youtube.com/watch?t=8&v=tXgxkwRfzqY)  
