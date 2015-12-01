@@ -40,6 +40,7 @@
 
 ## Fun with LEDs!
 * [7 LEDs on PCB](https://www.adafruit.com/products/2226)
+* [Dotstar overview](https://learn.adafruit.com/adafruit-dotstar-leds)
 
 ## Additional Info
 * [Difference between an accelerometer vs. gyroscope](http://www.livescience.com/40103-accelerometer-vs-gyroscope.html)
