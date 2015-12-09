@@ -19,7 +19,7 @@
 * SparkFun Electronics (<http://www.sparkfun.com>)
 
 ## CURRENT CONCEPT
-![](https://github.com/hsean/ECE-411-Practicum/blob/master/Concept%20Pictures/Concept7_wScrews_Render2.JPG)
+![](https://github.com/hsean/ECE-411-Practicum/blob/master/Pictures/Concept%20Pictures/Concept9_wScrews_Render1.JPG)
 
 ## INITIAL CONCEPT
-![](https://github.com/hsean/ECE-411-Practicum/blob/master/Pictures/Concept%20Pictures/LD_Pic3.JPG)
+![](https://github.com/hsean/ECE-411-Practicum/blob/master/Pictures/Concept%20Pictures/LD_Pic1.JPG)
