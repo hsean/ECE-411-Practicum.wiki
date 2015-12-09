@@ -22,4 +22,4 @@
 ![](https://github.com/hsean/ECE-411-Practicum/blob/master/Concept%20Pictures/Concept7_wScrews_Render2.JPG)
 
 ## INITIAL CONCEPT
-![](https://github.com/hsean/ECE-411-Practicum/blob/master/Pictures/LD_Pic1.JPG)
+![](https://github.com/hsean/ECE-411-Practicum/blob/master/Pictures/Concept%20Pictures/LD_Pic3.JPG)
