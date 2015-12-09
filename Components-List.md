@@ -1,3 +1,5 @@
+This page contains the list of components used to build the self leveling table.  Click a link to be re-directed to where the item can be purchased.   
+
 ## Purchased Components List   
 1. ATMEGA328-PU-ND x4
 2. Pololu Micro Maestro 6-channel USB Servo Controller
