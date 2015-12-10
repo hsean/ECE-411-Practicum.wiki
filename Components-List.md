@@ -2,11 +2,11 @@ This page contains the list of components used to build the self leveling table.
 
 ## ELECTRONICS
 [Micro Maestro Servo Controller](https://www.pololu.com/product/1350)   
-[Triple Axis Accelerometer Breakout]()   
-[Step Down Voltage Regulator]()   
+[Triple Axis Accelerometer Breakout](https://www.sparkfun.com/products/12756)   
+[Step Down Voltage Regulator](https://www.pololu.com/product/2842)   
 [HS-322HD Servo](https://www.servocity.com/html/hs-322hd_standard_deluxe.html#.VmkYFvkrLIV)   
-[Dotstar LED Strip]()   
-[Rocker Switch]()   
+[Dotstar LED Strip](https://www.adafruit.com/products/2237)   
+[Rocker Switch](https://www.pololu.com/product/1406)   
 
 ## PCB PARTS   
 [ATMEGA328 Microcontroller](http://www.digikey.com/product-detail/en/ATMEGA328-PU/ATMEGA328-PU-ND/2271026)   
