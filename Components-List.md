@@ -1,6 +1,6 @@
 This page contains the list of components used to build the self leveling table.  Click a link to be re-directed to where the item can be purchased.   
 
-## ELECTRONICS
+### ELECTRONICS
 [Micro Maestro Servo Controller](https://www.pololu.com/product/1350)   
 [Triple Axis Accelerometer Breakout](https://www.sparkfun.com/products/12756)   
 [Step Down Voltage Regulator](https://www.pololu.com/product/2842)   
@@ -8,15 +8,28 @@ This page contains the list of components used to build the self leveling table.
 [Dotstar LED Strip](https://www.adafruit.com/products/2237)   
 [Rocker Switch](https://www.pololu.com/product/1406)   
 
-## PCB PARTS   
+### PCB PARTS   
 [ATMEGA328 Microcontroller](http://www.digikey.com/product-detail/en/ATMEGA328-PU/ATMEGA328-PU-ND/2271026)   
-[16MHz Crystal Clock]() 
-[32 Ohm Resistor](http://www.digikey.com/product-search/en?keywords=%20311-82ERCT-ND)  
-[]()
-[]()
-[]()
+[16MHz Crystal Clock](http://www.digikey.com/product-detail/en/ABLS-16.000MHZ-B4-T/535-10226-2-ND/2184169) Example Clock
+[5V 1A Voltage Regulator](http://www.digikey.com/product-detail/en/LM2940CT-5.0%2FNOPB/LM2940CT-5.0%2FNOPB-ND/32575)
+[5V Buffer](http://www.digikey.com/product-detail/en/74ACT125PC/74ACT125PC-ND/211828)
+[82 Ohm Resistor](http://www.digikey.com/product-search/en?keywords=%20311-82ERCT-ND)  
+[68 Ohm Resistor](http://www.digikey.com/product-search/en?keywords=311-68ERCT-ND)
+[56 Ohm Resistor](http://www.digikey.com/product-search/en?keywords=311-56erct-nd)
+[150 Ohm Resistor](http://www.digikey.com/product-search/en?keywords=311-150erct-nd)
+[10K Ohm Resistor](http://www.digikey.com/product-search/en?keywords=311-10.0kfrct-nd)
+[LED Red](http://www.digikey.com/product-search/en?keywords=404-1042-1-nd)
+[LED Green](http://www.digikey.com/product-search/en?keywords=404-1046-1-nd)
+[LED Blue](http://www.digikey.com/product-search/en?keywords=732-4989-1-nd)
+[LED Yellow](http://www.digikey.com/product-search/en?keywords=404-1044-1-nd)
+[0.1uF Capacitor]()
+[22pF Capacitor]()
+[0.47uF Capacitor]()
+[22uF Capacitor]()
+[28pin DIP Socket](http://www.digikey.com/product-search/en?keywords=ED3050-5-nd)
+[14pin DIP Socket](http://www.digikey.com/product-search/en?keywords=ED3045-5-nd)
 
-## MOUNTING
+### MOUNTING
 [Standard Servo Plate A](https://www.servocity.com/html/standard_servo_plate_a__575112.html#.VmkYwPkrLIV)   
 [Hub Mount C](https://www.servocity.com/html/90o_hub_mount_c__545408_.html#.VmkYwfkrLIV)   
 [Threaded L Bracket](https://www.servocity.com/html/534-631_bracket.html)   
@@ -31,7 +44,7 @@ This page contains the list of components used to build the self leveling table.
 [Mounting Tape](https://www.servocity.com/html/mounting_tape.html#.VmkYxPkrLIW)    
 [Velcro](https://www.servocity.com/html/velcro.html#.Vmka8vkrLIU)   
 
-## HARDWARE
+### HARDWARE
 [6-32x3/8" Pan Head Phillips Machine Screw](https://www.servocity.com/html/6-32_pan_head_phillips_machine.html)   
 [4-40x1-3/4" Pan Head Phillips Machine Screw](https://www.servocity.com/html/4-40_pan_head_phillips_machine.html)   
 [4-40x1/2" Socket Head Machine Cap Screw](https://www.servocity.com/html/4-40_socket_head_machine_cap_s.html)   
