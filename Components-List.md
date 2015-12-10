@@ -21,3 +21,42 @@ This page contains the list of components used to build the self leveling table.
 6. Screws, Nuts, and Washers
  * <https://www.servocity.com/html/6-32_socket_head_machine_screw.html>
  * <https://www.servocity.com/html/6-32_nylock_nuts_pack__632142_.html#.VidLIH6rRhE>
+
+## ELECTRONICS
+[Micro Maestro Servo Controller](https://www.pololu.com/product/1350)   
+[Triple Axis Accelerometer Breakout]()
+[Step Down Voltage Regulator]()
+[HS-322HD Servo]()
+[Dotstar LED Strip]()
+[Rocker Switch]()
+
+## PCB PARTS
+[ATMEGA328 Microcontroller]()
+[16MHz Crystal Clock]()
+
+## MOUNTING
+[Standard Servo Plate A]()
+[Hub Mount C]()
+[Threaded L Bracket]()
+[1" 4-40 Aluminum Standoff]()
+[0.125" #4 Nylon Spacer]()
+[Mounting Tape]()
+[Acrylic 1/8" Thick. 12"x12" LW]()
+[2-56 Metal Clevis]()
+[2-56 Ball Link Set]()
+[2-56 Threaded Rod]()
+[Battery Holder]()
+[Velcro]()
+
+## HARDWARE
+[6-32x3/8" Pan Head Phillips Machine Acrew]()
+[4-40x1-3/4" Pan Head Phillips Machine Screw]()
+[4-40x1/2" Socket Head Machine Cap Screw]()
+[4-40x5/16" Pan Head Phillips Machine Screw]()
+[2-56x1/2" Socket Head Machine Cap Screw]()
+[2-56x1/2" Pan Head Phillips Machine Screw]()
+[2-56x3/8" Pan Head Phillips Machine Screw]()
+[4-40 Machine Screw Hex Nut]()
+[2-56 Machine Screw Hex Nut]()
+[#4 Standard Washer]()
+[#2 Standard Washer]()
