@@ -10,7 +10,11 @@ This page contains the list of components used to build the self leveling table.
 
 ## PCB PARTS   
 [ATMEGA328 Microcontroller](http://www.digikey.com/product-detail/en/ATMEGA328-PU/ATMEGA328-PU-ND/2271026)   
-[16MHz Crystal Clock]()   
+[16MHz Crystal Clock]() 
+[32 Ohm Resistor](http://www.digikey.com/product-search/en?keywords=%20311-82ERCT-ND)  
+[]()
+[]()
+[]()
 
 ## MOUNTING
 [Standard Servo Plate A](https://www.servocity.com/html/standard_servo_plate_a__575112.html#.VmkYwPkrLIV)   
